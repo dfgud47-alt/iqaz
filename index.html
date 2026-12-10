@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#552078"><meta name="description" content="إيقاظ - مواعظ يومية من آثار السلف والعلماء">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css"><title>إيقاظ</title>
+</head>
+<body>
+<header class="top">
+ <div class="brand"><div class="mark">إ</div><div><h1>إيقاظ</h1><p>تذكرة للقلب وخطوة إلى العمل</p></div></div>
+ <button id="notifyBtn" class="outline">تفعيل التذكير</button>
+</header>
+<main>
+ <section class="welcome">
+  <span class="eyebrow">زاد يومك</span><h2 id="greeting">السلام عليكِ ورحمة الله</h2>
+  <p>كلمات من آثار السلف والعلماء، نقرؤها لنتذكر ونعمل.</p>
+ </section>
+ <nav class="tabs">
+  <button class="tab active" data-view="today">ورد اليوم</button>
+  <button class="tab" data-view="library">المكتبة</button>
+  <button class="tab" data-view="favorites">المفضلة</button>
+ </nav>
+ <section id="todayView">
+  <div class="section-head"><h2>تذكرة الصباح</h2><span>☀️</span></div>
+  <article id="morningCard" class="quote-card"></article>
+  <div class="section-head"><h2>تذكرة المساء</h2><span>🌙</span></div>
+  <article id="eveningCard" class="quote-card"></article>
+ </section>
+ <section id="libraryView" hidden>
+  <div class="section-head"><h2>مكتبة المواعظ</h2></div>
+  <div id="categories" class="chips"></div><div id="libraryList"></div>
+ </section>
+ <section id="favoritesView" hidden>
+  <div class="section-head"><h2>المواعظ المحفوظة</h2></div><div id="favoritesList"></div>
+ </section>
+ <section class="notice">
+  <strong>تنبيه في التوثيق</strong>
+  <p>هذه مجموعة تأسيسية منقول نصها وعزوها من مراجع مذكورة في كل بطاقة. ذكر الأثر في كتاب لا يعني الحكم بصحة إسناده؛ لذلك لا تُعرض هذه النقول على أنها جميعًا صحيحة الثبوت. يُستكمل تخريج كل أثر قبل اعتماد النسخة العلمية النهائية.</p>
+ </section>
+</main>
+<footer>إيقاظ · تذكّر، وتعلّم، واعمل</footer>
+<dialog id="detailDialog"><button class="close" id="closeDialog">✕</button><div id="detailContent"></div></dialog>
+<script src="app.js"></script>
+</body></html>
